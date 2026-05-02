@@ -10,6 +10,18 @@ export default function About() {
       </h2>
       <div className="about-grid">
         <div className="about-narrative">
+          <figure className="portrait" aria-label="Photo of Yash Bhati">
+            <div className="portrait-frame">
+              <img src="/yash.jpg" alt="Yash Bhati" />
+              <span className="portrait-ring" aria-hidden="true"></span>
+              <span className="portrait-orbit" aria-hidden="true"></span>
+            </div>
+            <figcaption>
+              <span className="callsign">CALLSIGN</span>
+              <span className="cap-name">Yash Bhati</span>
+              <span className="cap-role">Engineer 3 · Ticketmaster · Gurgaon</span>
+            </figcaption>
+          </figure>
           <p>
             Six years shipping production software end-to-end — across{' '}
             <strong>web platforms, distributed services, data pipelines, and AI
